@@ -1,0 +1,9 @@
+env/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+db_3A27.sqlite3
+.env
+.idea/
+.vscode/
