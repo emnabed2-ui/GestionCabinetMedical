@@ -7,3 +7,7 @@ db_3A27.sqlite3
 .env
 .idea/
 .vscode/
+# Local databases and backups
+*.sqlite3
+*.sqlite3-journal
+backup.json
